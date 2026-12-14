@@ -9,6 +9,7 @@
 [![Site Oficial](https://img.shields.io/badge/Site-leomir.com.br-0ea5e9?style=for-the-badge&logo=googlechrome&logoColor=white)](https://leomir.com.br)
 [![Currículo](https://img.shields.io/badge/Currículo-Online-1e3a8a?style=for-the-badge&logo=readthedocs&logoColor=white)](https://leomir.com.br/curriculo)
 [![Lattes](https://img.shields.io/badge/CNPq-Currículo_Lattes-0284c7?style=for-the-badge&logo=academia&logoColor=white)](http://lattes.cnpq.br/4882359952928110)
+[![ORCID](https://img.shields.io/badge/ORCID-0000--0001--7838--3556-A6CE39?style=for-the-badge&logo=orcid&logoColor=white)](https://orcid.org/0000-0001-7838-3556)
 [![Instagram](https://img.shields.io/badge/Instagram-@leomirgrave-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/leomirgrave)
 
 </div>
